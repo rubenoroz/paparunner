@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <h1>Papa Runner</h1>
+
+        <!-- Pantalla de Menú -->
+        <div id="menu-screen" class="screen active">
+            <h2>Niveles</h2>
+            <button class="level-button" data-level="1">Nivel 1</button>
+            <button class="level-button" data-level="2">Nivel 2</button>
+        </div>
+
+        <!-- Pantalla de Juego -->
+        <div id="game-screen" class="screen">
+            <div id="game">
+                <div id="score">0</div>
+                <div id="goal">/ 1000</div>
+                <div id="potato">
+                    <div class="eye"></div>
+                    <div class="eye"></div>
+                    <div class="mouth"></div>
+                </div>
+                <div id="ground"></div>
+            </div>
+            <div class="instructions">
+                <strong>Barra Espaciadora</strong> = Saltar | <strong>Flecha ▼</strong> = Agacharse
+            </div>
+        </div>
+
+        <!-- Pantalla de Game Over -->
+        <div id="game-over-screen" class="screen">
+            <h2>¡Juego Terminado!</h2>
+            <button id="restart-button">Reintentar Nivel</button>
+            <button class="back-to-menu">Volver al Menú</button>
+        </div>
+
+        <!-- Pantalla de Nivel Completado -->
+        <div id="level-complete-screen" class="screen">
+            <h2 id="level-complete-title">¡Nivel Completado!</h2>
+            <p>¡Felicidades!</p>
+            <button id="next-level-button">Siguiente Nivel</button>
+            <button class="back-to-menu">Volver al Menú</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
